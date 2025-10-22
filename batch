@@ -1,0 +1,36 @@
+@echo off
+chcp 65001 >nul
+cd /d "%~dp0"
+
+title AI IT Resolution Assistant
+color 0A
+mode con: cols=85 lines=40
+
+echo.
+echo    ╔══════════════════════════════════════════════════════════════╗
+echo    ║                AI-POWERED IT RESOLUTION ASSISTANT            ║
+echo    ║                🤖 Intelligent System Diagnostics             ║
+echo    ╚══════════════════════════════════════════════════════════════╝
+echo.
+echo    🔍 Scanning your system with AI intelligence...
+echo    💡 Providing expert recommendations for issues...
+echo.
+
+python "%~dp0ai_assistant.py"
+
+echo.
+echo    ✅ AI analysis completed!
+echo    📋 Check 'ai_resolution_report.json' for detailed recommendations
+echo.
+pause
+
+:AI_ASSISTANT
+echo.
+echo    🤖 Launching AI-Powered Resolution Assistant...
+echo    💡 This uses AI to provide intelligent solutions...
+echo    ⏳ Analyzing system with artificial intelligence...
+python "%~dp0ai_assistant.py"
+echo.
+echo    ✅ AI analysis completed!
+pause
+goto MAIN_MENU

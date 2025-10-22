@@ -1,0 +1,86 @@
+============================================================
+IT RESOLUTION BOT - SYSTEM DIAGNOSTIC REPORT
+============================================================
+Generated on: 2025-10-16T10:49:56.676026
+Hostname: Asif
+OS: Windows 11
+Architecture: AMD64
+
+CPU INFORMATION:
+----------------------------------------
+Processor: Intel64 Family 6 Model 154 Stepping 4, GenuineIntel
+Physical cores: 6
+Logical cores: 8
+Current usage: 39.5%
+
+MEMORY INFORMATION:
+----------------------------------------
+Total: 7.68 GB
+Available: 2.66 GB
+Used: 5.02 GB (65.4%)
+
+DISK INFORMATION:
+----------------------------------------
+Device    Mountpoint    Total      Used      Free       Use %
+--------  ------------  ---------  --------  ---------  -------
+C:\       C:\           475.85 GB  79.09 GB  396.76 GB  16.6%
+
+NETWORK INFORMATION:
+----------------------------------------
+Interface: Ethernet
+  IP Address: 192.168.56.1
+  Status: Up
+Interface: Local Area Connection* 1
+  IP Address: 169.254.7.109
+  Status: Down
+Interface: Wi-Fi
+  IP Address: 192.168.1.5
+  Status: Up
+Interface: Bluetooth Network Connection
+  IP Address: 169.254.2.152
+  Status: Down
+Interface: Loopback Pseudo-Interface 1
+  IP Address: 127.0.0.1
+  Status: Up
+
+SECURITY ASSESSMENT:
+----------------------------------------
+Open ports: 135, 139, 445
+No suspicious processes detected
+
+TOP PROCESSES (by CPU usage):
+----------------------------------------
+  PID  Name                 CPU %    Memory %                Status
+-----  -------------------  -------  ----------------------  --------
+    0  System Idle Process  0%       9.935168060819124e-05%  running
+    4  System               0%       0.016194323939135176%   running
+  140                       0%       0.5075877362272491%     stopped
+  184  Registry             0%       0.6162287989723062%     running
+  340  unsecapp.exe         0%       0.12304705643324486%    running
+  424  FileSyncHelper.exe   0%       0.18986106164225347%    running
+  620  csrss.exe            0%       0.03780331447141677%    running
+  680  smss.exe             0%       0.008097161969567588%   running
+  916  RuntimeBroker.exe    0%       0.4759442259535402%     running
+  924  wininit.exe          0%       0.05215963231930041%    running
+
+AI ANALYSIS:
+----------------------------------------
+Historical data points: 21
+Memory usage trend: decreasing
+
+DETECTED ISSUES:
+----------------------------------------
+• Suspicious port 135 is open
+• Suspicious port 139 is open
+• Suspicious port 445 is open
+• AI detected anomalous system behavior
+
+RECOMMENDATIONS:
+----------------------------------------
+• Ensure port 135 is properly secured or closed if not needed
+• Ensure port 139 is properly secured or closed if not needed
+• Ensure port 445 is properly secured or closed if not needed
+• Investigate recent system changes or potential security issues
+
+============================================================
+End of report
